@@ -6,7 +6,7 @@ from gdmc.toolbox import writeBook, placeLectern, placeInventoryBlock
 from gdmc.interface import runCommand
 
 # writeBook(text, title="Chronicle", author=__author__, description="I wonder what's inside?", desccolor='gold')
-bookData = writeBook("Text!", "A new book", "Me!")
+bookData = writeBook("It\\'s text!", "A new book", "Me!")
 
 # placeLectern(x, y, z, bookData, facing=None)
 placeLectern(0, 60, 0, bookData)
@@ -51,6 +51,7 @@ The following special characters are used for formatting the book:
 - `\\\\s`: When at start of page, print page as string directly
 - `\\c`: When at start of line, align text to center
 - `\\r`: When at start of line, align text to right side
+- `\\'`: An apostrophe (')
 
 **IMPORTANT**: When using `\\\\s` text is directly interpreted by Minecraft, so all line breaks must be `\\\\n` to function
 

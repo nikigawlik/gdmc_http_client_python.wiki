@@ -82,8 +82,7 @@ text = ('New line:\n'
 ```
 Which results in the following book (second, empty page left out):
 
-![Image of first page](https://media.discordapp.net/attachments/702553022567284746/842982223212838922/unknown.png?width=509&height=609)
-![Image of third page](https://media.discordapp.net/attachments/702553022567284746/842982467785981962/unknown.png?width=502&height=610)
+![Image of first page](https://media.discordapp.net/attachments/702553022567284746/842982223212838922/unknown.png?width=509&height=609) ![Image of third page](https://media.discordapp.net/attachments/702553022567284746/842982467785981962/unknown.png?width=502&height=610)
 
 If you want to align characters as nicely as I have, here is what I've been doing:
 1. Open up the book in Minecraft and put in the characters (doesn't matter if they don't line up)
